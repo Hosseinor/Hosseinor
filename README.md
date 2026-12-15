@@ -7,4 +7,3 @@ I first stepped into the world of the web back in 2011, when online forums were 
 This is where I share the latest projects I've been building. Want to keep up with me? Come find me here:
 
 -  [X (Twitter)](https://X.com/HosseinWorks)
--  [Telegram Channel](https://t.me/HosseinWorks)
